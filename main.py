@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Two stars, great tides: deterministic entry program.
 
-Standard library only, no network. Revised after gate check. Writes the entry text to
+Standard library only, no network. Revised after gate check. Revised after gate check, under 140 chars. Writes the entry text to
 entry.txt in MAKEFUN_OUTPUT_DIR (default /output).
 """
 
@@ -13,7 +13,7 @@ MAX_CHARS = 140
 
 
 def check_entry(text):
-    """Gate checks: trimmed, length cap, single line when capped tight."""
+    """Gate checks for the moon review: trimmed, length cap, single line when capped tight."""
     if not text or text != text.strip():
         raise ValueError("entry must be trimmed")
     if MAX_CHARS and len(text) > MAX_CHARS:
